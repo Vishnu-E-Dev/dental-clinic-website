@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# DentalCare Clinic
 
-## Getting Started
+Monorepo with a separate **frontend** (Next.js) and **backend** (Node.js + Express + MongoDB).
 
-First, run the development server:
+## Structure
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+```text
+frontend/   # Next.js website + admin console (port 3000)
+backend/    # Doctors REST API (port 5000)
+docs/       # Shared documentation
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Quick start
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm install
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+# Terminal 1 — frontend
+npm run dev
 
-## Learn More
+# Terminal 2 — backend (optional; uses MongoDB)
+cp backend/.env.example backend/.env
+npm run dev:backend
+```
 
-To learn more about Next.js, take a look at the following resources:
+Frontend env: copy `frontend/.env.example` to `frontend/.env.local`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+See `frontend/README.md` for UI scripts and `docs/DOCTORS_API.md` for the API.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Root scripts
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Script | Description |
+|--------|-------------|
+| `npm run dev` | Start frontend (webpack dev server) |
+| `npm run dev:backend` | Start Express API |
+| `npm run build` | Production build (frontend) |
+| `npm run create-admin` | Create first MongoDB administrator (CLI) |

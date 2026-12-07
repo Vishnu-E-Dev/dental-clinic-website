@@ -2,26 +2,26 @@
   "name": "dental-clinic",
   "version": "0.1.0",
   "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
-  },
-  "dependencies": {
-    "next": "16.4.6",
-    "react": "19.3.0",
-    "react-dom": "19.3.0"
-  },
-  "devDependencies": {
-    "@tailwindcss/turbopack": "4.3.3",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "babel-plugin-react-compiler": "1.0.0",
-    "eslint": "^9",
-    "eslint-config-next": "16.4.6",
-    "tailwindcss": "4.3.3",
-    "typescript": "^5"
+    "dev": "npm run dev -w dental-clinic-frontend",
+    "dev:frontend": "npm run dev -w dental-clinic-frontend",
+    "dev:backend": "npm run dev -w dental-clinic-api",
+    "build": "npm run build -w dental-clinic-frontend",
+    "start": "npm run start -w dental-clinic-frontend",
+    "lint": "npm run lint -w dental-clinic-frontend",
+    "format": "npm run format -w dental-clinic-frontend",
+    "format:check": "npm run format:check -w dental-clinic-frontend",
+    "type-check": "npm run type-check -w dental-clinic-frontend",
+    "test": "npm run test -w dental-clinic-frontend",
+    "test:e2e": "npm run test:e2e -w dental-clinic-frontend",
+    "db:generate": "npm run db:generate -w dental-clinic-frontend",
+    "db:migrate": "npm run db:migrate -w dental-clinic-frontend",
+    "db:seed": "npm run db:seed -w dental-clinic-frontend",
+    "create-admin": "npm run create-admin -w dental-clinic-api",
+    "seed:doctors": "npm run seed:doctors -w dental-clinic-api"
   }
 }

@@ -1,0 +1,41 @@
+{
+  "name": "dental-clinic-api",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "create-admin": "node src/scripts/createAdmin.js",
+    "upsert:dev-admin": "node src/scripts/upsertDevAdmin.mjs",
+    "seed:doctors": "node src/scripts/seedDoctors.js",
+    "seed:doctors:dry": "node src/scripts/seedDoctors.js --dry-run",
+    "clear:demo-doctors": "node src/scripts/clearDemoDoctors.js",
+    "check:cloudinary": "node src/scripts/checkCloudinary.js",
+    "add:doctors:cloudinary": "node src/scripts/addDoctorsWithCloudinary.js",
+    "sync:doctor-images:indian": "node src/scripts/syncIndianDoctorPortraits.js",
+    "test": "node --test tests/**/*.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.9.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "multer": "^1.4.5-lts.2",
+    "node-cron": "^4.6.0",
+    "nodemailer": "^10.6.3",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node-cron": "^3.0.11",
+    "@types/nodemailer": "^8.0.2",
+    "supertest": "^7.1.1"
+  }
+}

@@ -1,0 +1,264 @@
+[
+  {
+    "slug": "demo-priya-nair",
+    "name": "Dr. Priya Nair",
+    "qualification": "BDS, MDS (Prosthodontics)",
+    "specialty": "Cosmetic Dentistry",
+    "experienceLabel": "12 years · Demonstration profile",
+    "yearsExperience": 12,
+    "initials": "PN",
+    "imageSrc": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=80",
+    "portraitSrc": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1400&q=80",
+    "imageAlt": "Demonstration portrait of a female dental professional",
+    "bio": "Dr. Priya Nair focuses on calm smile refinements, veneers and restorative harmony. This demonstration biography will be replaced with clinic-verified credentials.",
+    "focusAreas": [
+      "Smile design",
+      "Veneers",
+      "Whitening protocols"
+    ],
+    "education": [
+      "BDS — Demonstration University",
+      "MDS Prosthodontics — Demonstration Institute"
+    ],
+    "clinicalExpertise": [
+      "Aesthetic smile planning",
+      "Ceramic restorations",
+      "Minimally invasive cosmetic protocols"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Malayalam"
+    ],
+    "philosophy": "Clear conversations and paced appointments help patients feel informed before every cosmetic step.",
+    "featured": true
+  },
+  {
+    "slug": "demo-arjun-mehta",
+    "name": "Dr. Arjun Mehta",
+    "qualification": "BDS, MDS (Oral Implantology)",
+    "specialty": "Dental Implants",
+    "experienceLabel": "15 years · Demonstration profile",
+    "yearsExperience": 15,
+    "initials": "AM",
+    "imageSrc": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=900&q=80",
+    "portraitSrc": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=1400&q=80",
+    "imageAlt": "Demonstration portrait of a male dental professional",
+    "bio": "Dr. Arjun Mehta guides implant journeys with digital diagnostics and staged treatment planning. Demonstration content only.",
+    "focusAreas": [
+      "Single implants",
+      "Full-arch planning",
+      "Bone grafting review"
+    ],
+    "education": [
+      "BDS — Demonstration College of Dentistry",
+      "MDS Oral Implantology — Demonstration Academy"
+    ],
+    "clinicalExpertise": [
+      "Implant placement planning",
+      "Digital impression workflows",
+      "Prosthetic sequencing"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Gujarati"
+    ],
+    "philosophy": "Patients deserve a transparent timeline for implant visits, healing windows and restorative milestones."
+  },
+  {
+    "slug": "demo-sara-fernandes",
+    "name": "Dr. Sara Fernandes",
+    "qualification": "BDS, Diploma in Pediatric Dentistry",
+    "specialty": "Pediatric Dentistry",
+    "experienceLabel": "9 years · Demonstration profile",
+    "yearsExperience": 9,
+    "initials": "SF",
+    "imageSrc": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=900&q=80",
+    "portraitSrc": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=1400&q=80",
+    "imageAlt": "Demonstration portrait of a dental specialist",
+    "bio": "Dr. Sara Fernandes creates gentle first-visit experiences for children and caregivers. Placeholder biography pending clinic confirmation.",
+    "focusAreas": [
+      "First visits",
+      "Preventive care",
+      "Behaviour guidance"
+    ],
+    "education": [
+      "BDS — Demonstration Dental School",
+      "Diploma in Pediatric Dentistry — Demonstration Centre"
+    ],
+    "clinicalExpertise": [
+      "Child-friendly chairside communication",
+      "Preventive sealants and hygiene coaching",
+      "Early orthodontic observation"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Konkani"
+    ],
+    "philosophy": "A quieter room and simple explanations help children feel safe from the first consultation."
+  },
+  {
+    "slug": "demo-rahul-iyer",
+    "name": "Dr. Rahul Iyer",
+    "qualification": "BDS, MDS (Orthodontics)",
+    "specialty": "Orthodontics",
+    "experienceLabel": "11 years · Demonstration profile",
+    "yearsExperience": 11,
+    "initials": "RI",
+    "imageSrc": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=900&q=80",
+    "portraitSrc": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=1400&q=80",
+    "imageAlt": "Demonstration portrait of an orthodontist",
+    "bio": "Dr. Rahul Iyer plans aligner and braces journeys with progress reviews that stay easy to understand. Demonstration profile.",
+    "focusAreas": [
+      "Clear aligners",
+      "Growth guidance",
+      "Retention planning"
+    ],
+    "education": [
+      "BDS — Demonstration University",
+      "MDS Orthodontics — Demonstration Institute"
+    ],
+    "clinicalExpertise": [
+      "Aligner case selection",
+      "Bite correction sequencing",
+      "Retention and stability protocols"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Tamil"
+    ],
+    "philosophy": "Progress should feel measurable — every review explains what changed and what comes next."
+  },
+  {
+    "slug": "demo-meera-kapoor",
+    "name": "Dr. Meera Kapoor",
+    "qualification": "BDS, MDS (Periodontology)",
+    "specialty": "Periodontics",
+    "experienceLabel": "10 years · Demonstration profile",
+    "yearsExperience": 10,
+    "initials": "MK",
+    "imageSrc": "https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=900&q=80",
+    "portraitSrc": "https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=1400&q=80",
+    "imageAlt": "Demonstration portrait of a periodontist",
+    "bio": "Dr. Meera Kapoor supports gum health with preventive maintenance and staged periodontal care. Demonstration content.",
+    "focusAreas": [
+      "Gum therapy",
+      "Maintenance visits",
+      "Soft-tissue care"
+    ],
+    "education": [
+      "BDS — Demonstration College",
+      "MDS Periodontology — Demonstration Faculty"
+    ],
+    "clinicalExpertise": [
+      "Non-surgical periodontal therapy",
+      "Maintenance recall design",
+      "Soft-tissue assessment"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Punjabi"
+    ],
+    "philosophy": "Healthy gums are the foundation of lasting restorative and cosmetic outcomes."
+  },
+  {
+    "slug": "demo-vikram-desai",
+    "name": "Dr. Vikram Desai",
+    "qualification": "BDS, MDS (Oral & Maxillofacial Surgery)",
+    "specialty": "Oral Surgery",
+    "experienceLabel": "14 years · Demonstration profile",
+    "yearsExperience": 14,
+    "initials": "VD",
+    "imageSrc": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=900&q=80",
+    "portraitSrc": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=1400&q=80",
+    "imageAlt": "Demonstration portrait of an oral surgeon",
+    "bio": "Dr. Vikram Desai leads surgical consultations with careful preparation and recovery guidance. Demonstration profile only.",
+    "focusAreas": [
+      "Extractions",
+      "Surgical consults",
+      "Recovery planning"
+    ],
+    "education": [
+      "BDS — Demonstration University",
+      "MDS Oral & Maxillofacial Surgery — Demonstration Hospital"
+    ],
+    "clinicalExpertise": [
+      "Surgical assessment",
+      "Wisdom tooth evaluation",
+      "Post-operative care planning"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Marathi"
+    ],
+    "philosophy": "Surgical care should feel prepared — every step explained before the day of treatment."
+  },
+  {
+    "slug": "demo-ananya-shah",
+    "name": "Dr. Ananya Shah",
+    "qualification": "BDS",
+    "specialty": "Preventive Care",
+    "experienceLabel": "8 years · Demonstration profile",
+    "yearsExperience": 8,
+    "initials": "AS",
+    "imageSrc": "https://images.unsplash.com/photo-1527613426441-4da17471b66d?auto=format&fit=crop&w=900&q=80",
+    "portraitSrc": "https://images.unsplash.com/photo-1527613426441-4da17471b66d?auto=format&fit=crop&w=1400&q=80",
+    "imageAlt": "Demonstration portrait of a preventive care dentist",
+    "bio": "Dr. Ananya Shah emphasizes hygiene education and early detection during routine reviews. Demonstration biography.",
+    "focusAreas": [
+      "Hygiene coaching",
+      "Check-ups",
+      "Risk assessment"
+    ],
+    "education": [
+      "BDS — Demonstration School of Dentistry"
+    ],
+    "clinicalExpertise": [
+      "Comprehensive oral examinations",
+      "Preventive maintenance plans",
+      "Patient education conversations"
+    ],
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "philosophy": "Small preventive habits, reviewed consistently, protect long-term oral health."
+  },
+  {
+    "slug": "demo-karan-malhotra",
+    "name": "Dr. Karan Malhotra",
+    "qualification": "BDS, MDS (Conservative Dentistry & Endodontics)",
+    "specialty": "Endodontics",
+    "experienceLabel": "13 years · Demonstration profile",
+    "yearsExperience": 13,
+    "initials": "KM",
+    "imageSrc": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=900&q=80",
+    "portraitSrc": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=1400&q=80",
+    "imageAlt": "Demonstration portrait of an endodontist",
+    "bio": "Dr. Karan Malhotra provides root canal care with careful diagnosis and comfort-focused chairside updates. Demonstration profile.",
+    "focusAreas": [
+      "Root canal therapy",
+      "Retreatment review",
+      "Pain management"
+    ],
+    "education": [
+      "BDS — Demonstration University",
+      "MDS Endodontics — Demonstration Institute"
+    ],
+    "clinicalExpertise": [
+      "Endodontic diagnosis",
+      "Single and multi-visit RCT planning",
+      "Post-endodontic restoration guidance"
+    ],
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "philosophy": "Comfort and clarity matter most when patients arrive with dental pain."
+  }
+]

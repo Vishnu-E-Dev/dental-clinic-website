@@ -1,0 +1,152 @@
+/*
+ * DentalCare Clinic — Design Tokens
+ * Central source for colors, typography, spacing, layout, radius, and motion.
+ */
+
+:root {
+  /* Brand colors */
+  --dc-primary: #0b4f8a;
+  --dc-secondary: #176bce;
+  --dc-accent: #0ea5e9;
+  --dc-navy: #0f2742;
+  --dc-light-blue: #eff6ff;
+  --dc-bg: #ffffff;
+  --dc-bg-secondary: #f8fafc;
+  --dc-text: #0f172a;
+  --dc-text-secondary: #475569;
+  --dc-border: #e2e8f0;
+  --dc-success: #15803d;
+  --dc-error: #dc2626;
+  --dc-warning: #b45309;
+  --dc-white: #ffffff;
+
+  /* Semantic aliases (shadcn + app) */
+  --background: var(--dc-bg);
+  --foreground: var(--dc-text);
+  --card: var(--dc-bg);
+  --card-foreground: var(--dc-text);
+  --popover: var(--dc-bg);
+  --popover-foreground: var(--dc-text);
+  --primary: var(--dc-primary);
+  --primary-foreground: var(--dc-white);
+  --secondary: var(--dc-light-blue);
+  --secondary-foreground: var(--dc-primary);
+  --muted: var(--dc-bg-secondary);
+  --muted-foreground: var(--dc-text-secondary);
+  --accent: var(--dc-accent);
+  --accent-foreground: var(--dc-white);
+  --destructive: var(--dc-error);
+  --border: var(--dc-border);
+  --input: var(--dc-border);
+  --ring: var(--dc-secondary);
+  --success: var(--dc-success);
+  --success-foreground: var(--dc-white);
+  --warning: var(--dc-warning);
+  --warning-foreground: var(--dc-white);
+  --navy: var(--dc-navy);
+  --surface-blue: var(--dc-light-blue);
+  --surface-muted: var(--dc-bg-secondary);
+
+  /* Charts (clinical blues) */
+  --chart-1: var(--dc-primary);
+  --chart-2: var(--dc-secondary);
+  --chart-3: var(--dc-accent);
+  --chart-4: var(--dc-navy);
+  --chart-5: #64748b;
+
+  /* Sidebar */
+  --sidebar: var(--dc-bg-secondary);
+  --sidebar-foreground: var(--dc-text);
+  --sidebar-primary: var(--dc-primary);
+  --sidebar-primary-foreground: var(--dc-white);
+  --sidebar-accent: var(--dc-light-blue);
+  --sidebar-accent-foreground: var(--dc-primary);
+  --sidebar-border: var(--dc-border);
+  --sidebar-ring: var(--dc-secondary);
+
+  /* Radius — 6 / 8 / 12 / 16 */
+  --dc-radius-sm: 0.375rem;
+  --dc-radius-md: 0.5rem;
+  --dc-radius-lg: 0.75rem;
+  --dc-radius-xl: 1rem;
+  --radius-sm: var(--dc-radius-sm);
+  --radius-md: var(--dc-radius-md);
+  --radius-lg: var(--dc-radius-lg);
+  --radius-xl: var(--dc-radius-xl);
+  --radius: var(--dc-radius-md);
+
+  /* Spacing scale (8-pt system + 4px increments) */
+  --space-1: 0.25rem; /* 4 */
+  --space-2: 0.5rem; /* 8 */
+  --space-3: 0.75rem; /* 12 */
+  --space-4: 1rem; /* 16 */
+  --space-6: 1.5rem; /* 24 */
+  --space-8: 2rem; /* 32 */
+  --space-10: 2.5rem; /* 40 */
+  --space-12: 3rem; /* 48 */
+  --space-16: 4rem; /* 64 */
+  --space-20: 5rem; /* 80 */
+  --space-24: 6rem; /* 96 */
+  --space-30: 7.5rem; /* 120 */
+
+  /* Layout */
+  --container-max: 80rem; /* 1280px */
+  --container-pad-mobile: var(--space-4);
+  --container-pad-tablet: var(--space-6);
+  --container-pad-desktop: var(--space-8);
+  --grid-gap: var(--space-6);
+  --section-y-mobile: var(--space-10);
+  --section-y-tablet: var(--space-16);
+  --section-y-desktop: var(--space-20);
+
+  /* Controls */
+  --control-height: 2.75rem; /* 44px */
+  --control-height-lg: 3rem; /* 48px */
+
+  /* Shared site header metrics (keep navbar position identical on all pages) */
+  --header-topbar-h: 0rem;
+  --header-main-h: 4.25rem;
+  --header-total-h: var(--header-main-h);
+
+  /* Shadows — subtle only */
+  --shadow-xs: 0 1px 2px rgb(15 23 42 / 0.04);
+  --shadow-sm: 0 1px 3px rgb(15 23 42 / 0.06), 0 1px 2px rgb(15 23 42 / 0.04);
+  --shadow-md: 0 4px 12px rgb(15 23 42 / 0.06), 0 2px 4px rgb(15 23 42 / 0.04);
+  --shadow-lg: 0 12px 24px rgb(15 23 42 / 0.08), 0 4px 8px rgb(15 23 42 / 0.04);
+
+  /* Motion */
+  --motion-fast: 150ms;
+  --motion-base: 250ms;
+  --motion-slow: 400ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.45, 0, 0.55, 1);
+
+  /* Typography roles */
+  --font-heading: var(--font-manrope), system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  --font-body: var(--font-inter), system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --header-main-h: 4.75rem;
+    --header-total-h: var(--header-main-h);
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --header-topbar-h: 2.5rem; /* h-10 */
+    --header-main-h: 4.75rem;
+    --header-total-h: calc(var(--header-topbar-h) + var(--header-main-h));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-fast: 0ms;
+    --motion-base: 0ms;
+    --motion-slow: 0ms;
+  }
+}

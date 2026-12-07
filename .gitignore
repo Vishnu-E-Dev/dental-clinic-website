@@ -1,7 +1,5 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
 # dependencies
-/node_modules
+node_modules/
 /.pnp
 .pnp.*
 .yarn/*
@@ -12,26 +10,52 @@
 
 # testing
 /coverage
+/playwright-report
+test-results/
+**/test-results/
+/blob-report
+/playwright/.cache
 
 # next.js
 /.next/
+/frontend/.next/
 /out/
+/frontend/out/
 
 # production
 /build
+/dist
 
 # misc
 .DS_Store
+Thumbs.db
 *.pem
+
+# local data stores (contact inquiries, etc.)
+.data/
+
+# Payload media uploads (local disk fallback when R2 unset)
+/media
+/private-media
+src/payload-types.ts
+.memory-mongo-uri
 
 # debug
 npm-debug.log*
+backend/.env
+frontend/.env
+frontend/.env.local
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
+# env files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
 
 # vercel
 .vercel
@@ -39,3 +63,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# IDE / local tooling
+.idea
+.cursor/
+.agents/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+.vercel
+
+/src/generated/prisma

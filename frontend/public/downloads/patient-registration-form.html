@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Patient Registration Form · DentalCare Clinic</title>
+    <style>
+      :root {
+        --navy: #0f2742;
+        --primary: #0b4f8a;
+        --muted: #475569;
+        --border: #e2e8f0;
+      }
+      body {
+        margin: 0;
+        background: #f8fafc;
+        color: var(--navy);
+        font-family: system-ui, sans-serif;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 48px 24px 72px;
+        background: white;
+        border-left: 1px solid var(--border);
+        border-right: 1px solid var(--border);
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-family: Georgia, serif;
+      }
+      .eyebrow {
+        color: var(--primary);
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        font-size: 0.75rem;
+        font-weight: 700;
+      }
+      p {
+        color: var(--muted);
+      }
+      label {
+        display: block;
+        margin-top: 1rem;
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+      .line {
+        margin-top: 0.45rem;
+        border-bottom: 1px solid #94a3b8;
+        height: 1.6rem;
+      }
+      .grid {
+        display: grid;
+        gap: 0 1.25rem;
+        grid-template-columns: 1fr 1fr;
+      }
+      .note {
+        margin-top: 2rem;
+        padding: 1rem;
+        background: #eff6ff;
+        border: 1px solid var(--border);
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+      @media (max-width: 640px) {
+        .grid {
+          grid-template-columns: 1fr;
+        }
+      }
+      @media print {
+        body {
+          background: white;
+        }
+        main {
+          border: 0;
+          padding: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">DentalCare Clinic · Patient Resource</p>
+      <h1>Patient Registration Form</h1>
+      <p>
+        Demonstration registration fields for print or PDF conversion. Replace with
+        the clinic’s official form before launch.
+      </p>
+      <div class="grid">
+        <div>
+          <label>Full name</label>
+          <div class="line"></div>
+        </div>
+        <div>
+          <label>Date of birth</label>
+          <div class="line"></div>
+        </div>
+        <div>
+          <label>Phone</label>
+          <div class="line"></div>
+        </div>
+        <div>
+          <label>Email</label>
+          <div class="line"></div>
+        </div>
+      </div>
+      <label>Address</label>
+      <div class="line"></div>
+      <div class="line"></div>
+      <label>Emergency contact</label>
+      <div class="line"></div>
+      <label>Current medications / allergies</label>
+      <div class="line"></div>
+      <div class="line"></div>
+      <label>Reason for visit</label>
+      <div class="line"></div>
+      <div class="line"></div>
+      <p class="note">
+        Placeholder form only. Not for collecting live patient data from this static
+        download.
+      </p>
+    </main>
+  </body>
+</html>
